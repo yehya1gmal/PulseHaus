@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>PulseHaus — Smart Global Event Discovery &amp; Group Ticket Booking</title>
+  <meta name="title" content="PulseHaus — Smart Global Event Discovery &amp; Group Ticket Booking" />
+  <meta name="description"
+    content="Discover concerts, musical theater, festivals, and live events worldwide. Filter by vibe, visualize global venues, and book group tickets with friends on PulseHaus." />
+  <meta name="keywords"
+    content="event booking, concert tickets, musical theater, global events, live entertainment, group ticket booking, PulseHaus" />
+  <meta name="author" content="Yehya Ahmed Mohamed Gamal Eldien" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="canonical" href="https://yehya1gmal.github.io/pulsehaus/" />
+
+  <!-- Open Graph / Facebook / Discord / LinkedIn / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PulseHaus" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://yehya1gmal.github.io/pulsehaus/" />
+  <meta property="og:title" content="PulseHaus — Smart Global Event Discovery &amp; Group Ticket Booking" />
+  <meta property="og:description"
+    content="Explore concerts, musical theater, and live events across the globe. Filter what suits your vibe and book tickets for you and your friends in one place." />
+  <meta property="og:image" content="https://yehya1gmal.github.io/pulsehaus/assets/og-image.webp" />
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PulseHaus global event discovery and group ticket booking platform preview" />
+
+  <!-- X (Twitter) Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="" />
+  <meta name="twitter:creator" content="" />
+  <meta name="twitter:url" content="https://yehya1gmal.github.io/pulsehaus/" />
+  <meta name="twitter:title" content="PulseHaus — Smart Global Event Discovery &amp; Group Ticket Booking" />
+  <meta name="twitter:description"
+    content="Explore concerts, musical theater, and live events across the globe. Filter what suits your vibe and book tickets for you and your friends in one place." />
+  <meta name="twitter:image" content="https://yehya1gmal.github.io/pulsehaus/assets/og-image.webp" />
+  <meta name="twitter:image:alt" content="PulseHaus global event discovery and group ticket booking platform preview" />
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="./assets/favicon.webp" />
+  <link rel="icon" type="image/webp" sizes="192x192" href="./assets/icon-192.webp" />
+  <link rel="icon" type="image/webp" sizes="512x512" href="./assets/icon-512.webp" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.webp" />
+  <link rel="manifest" href="./manifest.json" />
+
+  <meta name="theme-color" content="#111329">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Structured Data (JSON-LD for Rich Google Results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "PulseHaus",
+    "url": "https://yehya1gmal.github.io/pulsehaus/",
+    "description": "Smart global event booking platform to discover, filter, and book tickets for concerts, musical theater, and live events with friends.",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "Web",
+    "author": {
+      "@type": "Person",
+      "name": "Yehya Ahmed Mohamed Gamal Eldien"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="site-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="PulseHaus home"><span class="pulse-dot"></span> PULSEHAUS</a>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#events">Events</a>
+      <a href="#categories">Categories</a>
+      <a href="#book">Book tickets</a>
+    </nav>
+    <button class="nav-ticket" type="button" data-scroll="#book">Get tickets <span>↗</span></button>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="main-nav"
+      aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="pulse-dot small"></span> THE CITY IS ON</p>
+        <h1 id="hero-title">Find your <em>next</em> live moment.</h1>
+        <p class="hero-text">One quick booking desk for the concerts, workshops, talks, and night-long stories you want
+          to remember.</p>
+        <div class="hero-actions">
+          <button class="primary-button" type="button" data-scroll="#events">Explore events <span>↓</span></button>
+          <button class="watch-button" type="button" data-scroll="#featured-event"><span class="play-icon">▶</span> See
+            what is next</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="poster poster-one"><span>LIVE</span><strong>06<br />14</strong><i>HARBOR ROOM</i></div>
+        <div class="poster poster-two"><span>AFTER<br />DARK</span><i>12 AM</i></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <p class="art-label">PULSE / 004<br /><span>SEASON TICKETS OPEN</span></p>
+      </div>
+      <aside class="hero-live-card" aria-label="Featured event countdown">
+        <div><span class="live-label"><i></i> LIVE INVENTORY</span><strong>NEON FIELDS</strong>
+          <p>Fri · 14 Jun · 20:00</p>
+        </div>
+        <div class="mini-countdown"><span><b id="mini-days">02</b>D</span><span><b
+              id="mini-hours">13</b>H</span><span><b id="mini-minutes">44</b>M</span></div>
+      </aside>
+    </section>
+
+    <section class="events-section" id="events" aria-labelledby="events-title">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">01 / FIND THE SIGNAL</p>
+          <h2 id="events-title">Upcoming, not ordinary.</h2>
+        </div>
+        <p>Pick a feeling, a date, or a room. Every listing is ready to move straight into your booking desk.</p>
+      </div>
+
+      <div class="event-tools">
+        <label class="search-field"><span>⌕</span><input id="event-search" type="search"
+            placeholder="Search artists, topics, venues..." aria-label="Search events" /></label>
+        <div class="filter-pills" id="categories">
+          <button class="filter-pill active" type="button" data-filter="all">All events</button>
+          <button class="filter-pill" type="button" data-filter="concert">Concerts</button>
+          <button class="filter-pill" type="button" data-filter="conference">Conferences</button>
+          <button class="filter-pill" type="button" data-filter="workshop">Workshops</button>
+          <button class="filter-pill" type="button" data-filter="festival">Festivals</button>
+        </div>
+      </div>
+
+      <div class="event-grid" id="event-grid">
+        <article class="event-card featured" id="featured-event" data-category="concert" data-event="neon">
+          <div class="event-visual neon-visual"><span class="event-date">JUN<br /><b>14</b></span><span
+              class="event-category">CONCERT</span>
+            <div class="visual-type">NEON<br />FIELDS</div>
+          </div>
+          <div class="event-info">
+            <div>
+              <p>Harbor Room · 20:00</p>
+              <h3>Neon Fields: Summer Opening</h3>
+            </div><button type="button" class="card-select" data-select-event="neon">View event <span>↗</span></button>
+          </div>
+        </article>
+        <article class="event-card" data-category="conference" data-event="future">
+          <div class="event-visual future-visual"><span class="event-date">JUN<br /><b>21</b></span><span
+              class="event-category">CONFERENCE</span>
+            <div class="visual-type">FUTURE<br />FORM</div>
+          </div>
+          <div class="event-info">
+            <div>
+              <p>Foundry Hall · 09:30</p>
+              <h3>Future Form: Creative Systems</h3>
+            </div><button type="button" class="card-select" data-select-event="future">View event
+              <span>↗</span></button>
+          </div>
+        </article>
+        <article class="event-card" data-category="workshop" data-event="form">
+          <div class="event-visual form-visual"><span class="event-date">JUN<br /><b>26</b></span><span
+              class="event-category">WORKSHOP</span>
+            <div class="visual-type">MAKE<br />SPACE</div>
+          </div>
+          <div class="event-info">
+            <div>
+              <p>Studio 04 · 18:30</p>
+              <h3>Make Space: Clay & Conversation</h3>
+            </div><button type="button" class="card-select" data-select-event="form">View event <span>↗</span></button>
+          </div>
+        </article>
+        <article class="event-card" data-category="festival" data-event="sunday">
+          <div class="event-visual sunday-visual"><span class="event-date">JUL<br /><b>06</b></span><span
+              class="event-category">FESTIVAL</span>
+            <div class="visual-type">SUNDAY<br />COMMON</div>
+          </div>
+          <div class="event-info">
+            <div>
+              <p>Riverside Park · 13:00</p>
+              <h3>Sunday Common: Food, Music & Makers</h3>
+            </div><button type="button" class="card-select" data-select-event="sunday">View event
+              <span>↗</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-events" id="empty-events" hidden>No events match that search yet. Try another word or category.
+      </p>
+    </section>
+
+    <section class="booking-section" id="book" aria-labelledby="booking-title">
+      <div class="booking-topline"><span class="kicker"><i class="pulse-dot small"></i> 02 / YOUR
+          RESERVATION</span><span class="availability"><i></i> <b id="available-seats">42</b> seats available for the
+          selected event</span></div>
+      <div class="booking-heading">
+        <h2 id="booking-title">Build your night,<br /><em>seat by seat.</em></h2>
+        <p>Choose your event, ticket tier, and the places you want to be. Your total updates instantly.</p>
+      </div>
+
+      <div class="booking-layout">
+        <div class="booking-controls">
+          <section class="panel event-picker-panel" aria-labelledby="event-choice-title">
+            <div class="panel-label"><span>01</span>
+              <h3 id="event-choice-title">Choose an event</h3>
+            </div>
+            <label class="event-select-label">Event
+              <select id="event-select" aria-label="Select event">
+                <option value="neon">Neon Fields: Summer Opening — Jun 14</option>
+                <option value="future">Future Form: Creative Systems — Jun 21</option>
+                <option value="form">Make Space: Clay & Conversation — Jun 26</option>
+                <option value="sunday">Sunday Common: Food, Music & Makers — Jul 06</option>
+              </select>
+            </label>
+            <div class="selected-event-line"><span class="event-color"></span>
+              <div><b id="selected-event-name">Neon Fields: Summer Opening</b><small id="selected-event-meta">Harbor
+                  Room · Friday, 14 June · 20:00</small></div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="ticket-choice-title">
+            <div class="panel-label"><span>02</span>
+              <h3 id="ticket-choice-title">Pick a ticket</h3>
+            </div>
+            <div class="ticket-options" id="ticket-options">
+              <button class="ticket-type" type="button" data-ticket="regular"
+                data-price="20"><span><b>Regular</b><small>Entry to the main
+                    event</small></span><strong>$20</strong></button>
+              <button class="ticket-type active" type="button" data-ticket="standard"
+                data-price="35"><span><b>Standard</b><small>Priority entry & venue
+                    access</small></span><strong>$35</strong></button>
+              <button class="ticket-type" type="button" data-ticket="vip" data-price="60"><span><b>VIP</b><small>Fast
+                    track & lounge access</small></span><strong>$60</strong></button>
+              <button class="ticket-type" type="button" data-ticket="premium"
+                data-price="100"><span><b>Premium</b><small>Best view & artist
+                    experience</small></span><strong>$100</strong></button>
+            </div>
+          </section>
+
+          <section class="panel seating-panel" aria-labelledby="seating-title">
+            <div class="panel-label"><span>03</span>
+              <h3 id="seating-title">Choose your seats</h3><small>Selected: <b id="selected-seat-text">None</b></small>
+            </div>
+            <div class="stage">STAGE / FRONT</div>
+            <div class="seat-map" id="seat-map" aria-label="Interactive seat selection"></div>
+            <div class="seat-legend"><span><i class="seat available"></i> Available</span><span><i
+                  class="seat selected"></i> Selected</span><span><i class="seat occupied"></i> Taken</span></div>
+          </section>
+        </div>
+
+        <aside class="order-sidebar">
+          <div class="order-card">
+            <div class="order-card-header"><span class="pulse-dot small"></span>
+              <p>LIVE ORDER</p><button class="reset-order" id="reset-order" type="button">Reset</button>
+            </div>
+            <div class="order-event"><span id="order-date">14<br />JUN</span>
+              <div>
+                <p id="order-event-category">CONCERT · HARBOR ROOM</p>
+                <h3 id="order-event-name">Neon Fields</h3><small id="order-event-time">Fri, 14 Jun · 20:00</small>
+              </div>
+            </div>
+            <dl class="order-lines">
+              <div>
+                <dt>Ticket</dt>
+                <dd id="summary-ticket">Standard × 0</dd>
+              </div>
+              <div>
+                <dt>Seats</dt>
+                <dd id="summary-seats">Choose seats</dd>
+              </div>
+              <div>
+                <dt>Quantity</dt>
+                <dd id="summary-quantity">0 tickets</dd>
+              </div>
+              <div>
+                <dt>Subtotal</dt>
+                <dd id="summary-subtotal">$0.00</dd>
+              </div>
+              <div class="discount-line">
+                <dt>Discount</dt>
+                <dd id="summary-discount">−$0.00</dd>
+              </div>
+            </dl>
+            <label class="promo-field">Promo code <span><input id="promo-code" type="text"
+                  placeholder="TRY PULSE10" /><button id="apply-promo" type="button">Apply</button></span><small
+                id="promo-message">Use <b>PULSE10</b> for 10% off.</small></label>
+            <div class="total-line"><span>Total</span><strong id="summary-total">$0.00</strong></div>
+            <button class="primary-button checkout-button" id="continue-booking" type="button">Continue to details
+              <span>→</span></button>
+          </div>
+          <p class="secure-note">◈ Secure demo checkout · No real payment is processed</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="details-section" id="details" aria-labelledby="details-title">
+      <div class="details-copy">
+        <p class="kicker">03 / YOUR DETAILS</p>
+        <h2 id="details-title">Almost through the door.</h2>
+        <p>Share a few details so we can prepare your digital ticket. Required fields are marked in lime.</p>
+      </div>
+      <form class="booking-form" id="booking-form" novalidate>
+        <label>Full name <input id="full-name" name="name" type="text" placeholder="Your full name" required /><small
+            class="field-error"></small></label>
+        <label>Email address <input id="email" name="email" type="email" placeholder="you@email.com" required /><small
+            class="field-error"></small></label>
+        <label>Phone number <input id="phone" name="phone" type="tel" placeholder="+1 555 012 3456" required /><small
+            class="field-error"></small></label>
+        <label>Payment method <select id="payment" name="payment" required>
+            <option value="">Choose a method</option>
+            <option>Card ending in 4242</option>
+            <option>Mobile wallet</option>
+            <option>Bank transfer</option>
+          </select><small class="field-error"></small></label>
+        <button class="primary-button confirm-button" type="submit">Confirm booking <span>→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#top"><span class="pulse-dot"></span> PULSEHAUS</a>
+    <p>Smart plans for live nights.</p><span>© 2026 · EVENT BOOKING DEMO</span>
+  </footer>
+
+  <div class="confirmation" id="confirmation" hidden>
+    <div class="confirmation-card" role="dialog" aria-modal="true" aria-labelledby="confirmation-title">
+      <button class="close-modal" type="button" id="close-confirmation" aria-label="Close confirmation">×</button>
+      <span class="confirmation-pulse"><i class="pulse-dot"></i><i class="pulse-dot small"></i></span>
+      <p class="kicker">BOOKING CONFIRMED</p>
+      <h2 id="confirmation-title">You’re on<br /><em>the list.</em></h2>
+      <p class="confirmation-copy" id="confirmation-copy">Your digital ticket is ready.</p>
+      <div class="digital-ticket">
+        <div class="ticket-main"><span class="ticket-brand">PULSEHAUS / ADMIT ONE</span>
+          <h3 id="ticket-event-name">NEON FIELDS</h3>
+          <p id="ticket-event-meta">FRI 14 JUN · 20:00 · HARBOR ROOM</p>
+          <div><span>GUEST <b id="ticket-guest">GUEST NAME</b></span><span>SEATS <b
+                id="ticket-seats">—</b></span><span>TYPE <b id="ticket-type">STANDARD</b></span></div>
+        </div>
+        <div class="ticket-code" aria-label="Decorative digital ticket code">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <button class="primary-button" type="button" id="close-confirmation-button">Back to events <span>↗</span></button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
